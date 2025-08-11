@@ -1,0 +1,21 @@
+student_name,class,submission_status,quiz_score,quiz_date,region
+Alice Johnson,Grade 8,Submitted,85,2024-01-15,Northeast
+Bob Smith,Grade 8,Not Submitted,0,2024-01-15,Northeast
+Carol Davis,Grade 8,Submitted,92,2024-01-15,Northeast
+David Wilson,Grade 8,Not Submitted,0,2024-01-15,Northeast
+Emma Brown,Grade 9,Submitted,78,2024-01-16,Southwest
+Frank Miller,Grade 9,Submitted,95,2024-01-16,Southwest
+Grace Lee,Grade 9,Not Submitted,0,2024-01-16,Southwest
+Henry Taylor,Grade 9,Submitted,88,2024-01-16,Southwest
+Ivy Chen,Grade 10,Submitted,91,2024-01-17,Northwest
+Jack Anderson,Grade 10,Not Submitted,0,2024-01-17,Northwest
+Kate Rodriguez,Grade 10,Submitted,76,2024-01-17,Northwest
+Liam Thompson,Grade 10,Submitted,89,2024-01-17,Northwest
+Maya Patel,Grade 11,Submitted,94,2024-01-18,Southeast
+Noah Garcia,Grade 11,Not Submitted,0,2024-01-18,Southeast
+Olivia Martinez,Grade 11,Submitted,82,2024-01-18,Southeast
+Paul Kim,Grade 11,Submitted,87,2024-01-18,Southeast
+Quinn Johnson,Grade 12,Submitted,96,2024-01-19,Central
+Rachel White,Grade 12,Not Submitted,0,2024-01-19,Central
+Sam Davis,Grade 12,Submitted,79,2024-01-19,Central
+Tina Lopez,Grade 12,Submitted,93,2024-01-19,Central
